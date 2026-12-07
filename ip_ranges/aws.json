@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796052425",
-  "createDate": "2026-11-30-15-27-05",
+  "syncToken": "1796656025",
+  "createDate": "2026-12-07-15-07-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -1375,6 +1375,12 @@
       "region": "eu-west-3",
       "service": "AMAZON",
       "network_border_group": "eu-west-3"
+    },
+    {
+      "ip_prefix": "40.163.7.0/24",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1"
     },
     {
       "ip_prefix": "52.93.19.0/24",
@@ -2901,6 +2907,12 @@
       "network_border_group": "us-west-1"
     },
     {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "AMAZON",
+      "network_border_group": "sa-west-1"
+    },
+    {
       "ip_prefix": "15.221.36.0/22",
       "region": "ap-southeast-1",
       "service": "AMAZON",
@@ -3505,6 +3517,12 @@
       "region": "eu-central-1",
       "service": "AMAZON",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ip_prefix": "51.0.248.0/31",
+      "region": "eusc-de-east-1",
+      "service": "AMAZON",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ip_prefix": "52.94.199.0/24",
@@ -5953,6 +5971,12 @@
       "region": "us-west-1",
       "service": "AMAZON",
       "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "16.21.104.0/22",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "16.195.0.0/16",
@@ -19959,6 +19983,12 @@
       "network_border_group": "eu-south-2"
     },
     {
+      "ip_prefix": "40.163.6.0/24",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "ip_prefix": "46.137.128.0/18",
       "region": "eu-west-1",
       "service": "AMAZON",
@@ -20889,6 +20919,12 @@
       "network_border_group": "us-west-1"
     },
     {
+      "ip_prefix": "16.21.100.0/22",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "23.228.198.0/24",
       "region": "GLOBAL",
       "service": "AMAZON",
@@ -21649,6 +21685,12 @@
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "15.248.192.0/31",
+      "region": "us-south-1",
+      "service": "AMAZON",
+      "network_border_group": "us-south-1"
     },
     {
       "ip_prefix": "16.56.0.0/18",
@@ -27651,6 +27693,12 @@
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
     },
     {
+      "ip_prefix": "103.14.4.0/23",
+      "region": "us-east-2",
+      "service": "AMAZON",
+      "network_border_group": "us-east-2"
+    },
+    {
       "ip_prefix": "150.222.15.127/32",
       "region": "us-east-1",
       "service": "AMAZON",
@@ -28983,6 +29031,12 @@
       "network_border_group": "ap-northeast-1"
     },
     {
+      "ip_prefix": "16.21.108.0/22",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "16.59.0.0/16",
       "region": "us-east-2",
       "service": "AMAZON",
@@ -30219,6 +30273,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "ip_prefix": "16.21.96.0/22",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "52.18.0.0/15",
       "region": "eu-west-1",
       "service": "AMAZON",
@@ -31315,6 +31375,12 @@
       "region": "ap-southeast-1",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "64.113.200.0/21",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "99.83.110.0/24",
@@ -34173,6 +34239,12 @@
       "network_border_group": "ap-southeast-3"
     },
     {
+      "ip_prefix": "15.233.42.0/23",
+      "region": "ap-southeast-3",
+      "service": "AMAZON",
+      "network_border_group": "ap-southeast-3"
+    },
+    {
       "ip_prefix": "43.218.156.0/24",
       "region": "ap-southeast-3",
       "service": "AMAZON",
@@ -34513,6 +34585,12 @@
       "region": "ca-central-1",
       "service": "AMAZON",
       "network_border_group": "ca-central-1"
+    },
+    {
+      "ip_prefix": "16.174.214.0/23",
+      "region": "ca-west-1",
+      "service": "AMAZON",
+      "network_border_group": "ca-west-1"
     },
     {
       "ip_prefix": "16.174.54.0/23",
@@ -37467,6 +37545,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "ip_prefix": "16.21.104.0/22",
+      "region": "us-west-2",
+      "service": "S3",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "3.5.196.0/22",
       "region": "ap-east-2",
       "service": "S3",
@@ -38349,6 +38433,12 @@
       "network_border_group": "me-south-1"
     },
     {
+      "ip_prefix": "16.21.100.0/22",
+      "region": "us-west-2",
+      "service": "S3",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "52.95.191.0/24",
       "region": "eu-west-2",
       "service": "S3",
@@ -38805,6 +38895,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "ip_prefix": "16.21.108.0/22",
+      "region": "us-west-2",
+      "service": "S3",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "52.219.152.0/22",
       "region": "ap-northeast-1",
       "service": "S3",
@@ -38863,6 +38959,12 @@
       "region": "eu-central-1",
       "service": "S3",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ip_prefix": "16.21.96.0/22",
+      "region": "us-west-2",
+      "service": "S3",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "52.82.164.0/22",
@@ -41493,6 +41595,12 @@
       "network_border_group": "eu-west-1"
     },
     {
+      "ip_prefix": "40.163.7.0/24",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1"
+    },
+    {
       "ip_prefix": "54.206.0.0/16",
       "region": "ap-southeast-2",
       "service": "EC2",
@@ -42031,6 +42139,12 @@
       "region": "us-west-1",
       "service": "EC2",
       "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "EC2",
+      "network_border_group": "sa-west-1"
     },
     {
       "ip_prefix": "46.51.192.0/20",
@@ -43153,6 +43267,12 @@
       "region": "us-east-1",
       "service": "EC2",
       "network_border_group": "us-east-1-dfw-1"
+    },
+    {
+      "ip_prefix": "16.21.104.0/22",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "18.216.0.0/14",
@@ -48093,6 +48213,12 @@
       "network_border_group": "eu-south-2"
     },
     {
+      "ip_prefix": "40.163.6.0/24",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "ip_prefix": "46.137.128.0/18",
       "region": "eu-west-1",
       "service": "EC2",
@@ -48466,6 +48592,12 @@
     },
     {
       "ip_prefix": "15.193.136.0/22",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
+    },
+    {
+      "ip_prefix": "16.21.100.0/22",
       "region": "us-west-2",
       "service": "EC2",
       "network_border_group": "us-west-2"
@@ -50703,6 +50835,12 @@
       "network_border_group": "ap-southeast-1-sggov-sin-1b"
     },
     {
+      "ip_prefix": "103.14.4.0/23",
+      "region": "us-east-2",
+      "service": "EC2",
+      "network_border_group": "us-east-2"
+    },
+    {
       "ip_prefix": "198.41.100.0/24",
       "region": "us-east-1",
       "service": "EC2",
@@ -51151,6 +51289,12 @@
       "region": "eu-north-1",
       "service": "EC2",
       "network_border_group": "eu-north-1"
+    },
+    {
+      "ip_prefix": "16.21.108.0/22",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "16.59.0.0/16",
@@ -51615,6 +51759,12 @@
       "network_border_group": "ap-southeast-7"
     },
     {
+      "ip_prefix": "16.21.96.0/22",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
+    },
+    {
       "ip_prefix": "52.18.0.0/15",
       "region": "eu-west-1",
       "service": "EC2",
@@ -51943,6 +52093,12 @@
       "region": "ap-southeast-1",
       "service": "EC2",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "64.113.200.0/21",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "3.128.0.0/15",
@@ -55521,13 +55677,31 @@
       "network_border_group": "af-south-1"
     },
     {
+      "ip_prefix": "3.43.131.0/25",
+      "region": "af-south-1",
+      "service": "CODEBUILD",
+      "network_border_group": "af-south-1"
+    },
+    {
       "ip_prefix": "16.162.162.96/29",
       "region": "ap-east-1",
       "service": "CODEBUILD",
       "network_border_group": "ap-east-1"
     },
     {
+      "ip_prefix": "3.45.4.0/25",
+      "region": "ap-east-1",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-east-1"
+    },
+    {
       "ip_prefix": "13.112.191.184/29",
+      "region": "ap-northeast-1",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-northeast-1"
+    },
+    {
+      "ip_prefix": "3.44.158.128/25",
       "region": "ap-northeast-1",
       "service": "CODEBUILD",
       "network_border_group": "ap-northeast-1"
@@ -55551,13 +55725,31 @@
       "network_border_group": "ap-northeast-2"
     },
     {
+      "ip_prefix": "3.43.10.128/25",
+      "region": "ap-northeast-2",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-northeast-2"
+    },
+    {
       "ip_prefix": "15.152.24.128/29",
       "region": "ap-northeast-3",
       "service": "CODEBUILD",
       "network_border_group": "ap-northeast-3"
     },
     {
+      "ip_prefix": "18.96.19.0/25",
+      "region": "ap-northeast-3",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-northeast-3"
+    },
+    {
       "ip_prefix": "13.127.70.136/29",
+      "region": "ap-south-1",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-south-1"
+    },
+    {
+      "ip_prefix": "18.96.235.128/25",
       "region": "ap-south-1",
       "service": "CODEBUILD",
       "network_border_group": "ap-south-1"
@@ -55575,7 +55767,19 @@
       "network_border_group": "ap-south-2"
     },
     {
+      "ip_prefix": "18.99.164.0/25",
+      "region": "ap-south-2",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-south-2"
+    },
+    {
       "ip_prefix": "13.213.75.224/29",
+      "region": "ap-southeast-1",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "18.99.32.128/25",
       "region": "ap-southeast-1",
       "service": "CODEBUILD",
       "network_border_group": "ap-southeast-1"
@@ -55593,6 +55797,12 @@
       "network_border_group": "ap-southeast-2"
     },
     {
+      "ip_prefix": "18.98.207.0/25",
+      "region": "ap-southeast-2",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-2"
+    },
+    {
       "ip_prefix": "3.26.127.24/29",
       "region": "ap-southeast-2",
       "service": "CODEBUILD",
@@ -55605,10 +55815,28 @@
       "network_border_group": "ap-southeast-3"
     },
     {
+      "ip_prefix": "18.98.101.128/25",
+      "region": "ap-southeast-3",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-3"
+    },
+    {
       "ip_prefix": "16.50.248.32/28",
       "region": "ap-southeast-4",
       "service": "CODEBUILD",
       "network_border_group": "ap-southeast-4"
+    },
+    {
+      "ip_prefix": "18.99.194.128/25",
+      "region": "ap-southeast-4",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-4"
+    },
+    {
+      "ip_prefix": "18.97.65.128/25",
+      "region": "ap-southeast-5",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-5"
     },
     {
       "ip_prefix": "56.68.33.32/28",
@@ -55623,10 +55851,28 @@
       "network_border_group": "ap-southeast-6"
     },
     {
+      "ip_prefix": "5.60.33.128/25",
+      "region": "ap-southeast-6",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-6"
+    },
+    {
+      "ip_prefix": "18.97.82.128/25",
+      "region": "ap-southeast-7",
+      "service": "CODEBUILD",
+      "network_border_group": "ap-southeast-7"
+    },
+    {
       "ip_prefix": "43.209.155.112/28",
       "region": "ap-southeast-7",
       "service": "CODEBUILD",
       "network_border_group": "ap-southeast-7"
+    },
+    {
+      "ip_prefix": "18.99.9.128/25",
+      "region": "ca-central-1",
+      "service": "CODEBUILD",
+      "network_border_group": "ca-central-1"
     },
     {
       "ip_prefix": "3.98.171.224/29",
@@ -55639,6 +55885,12 @@
       "region": "ca-central-1",
       "service": "CODEBUILD",
       "network_border_group": "ca-central-1"
+    },
+    {
+      "ip_prefix": "3.40.10.128/25",
+      "region": "eu-central-1",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-central-1"
     },
     {
       "ip_prefix": "3.68.251.232/29",
@@ -55659,6 +55911,12 @@
       "network_border_group": "eu-central-2"
     },
     {
+      "ip_prefix": "18.98.226.128/25",
+      "region": "eu-central-2",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-central-2"
+    },
+    {
       "ip_prefix": "13.48.4.192/29",
       "region": "eu-north-1",
       "service": "CODEBUILD",
@@ -55666,6 +55924,12 @@
     },
     {
       "ip_prefix": "13.51.253.80/29",
+      "region": "eu-north-1",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-north-1"
+    },
+    {
+      "ip_prefix": "18.99.103.128/25",
       "region": "eu-north-1",
       "service": "CODEBUILD",
       "network_border_group": "eu-north-1"
@@ -55683,13 +55947,31 @@
       "network_border_group": "eu-south-1"
     },
     {
+      "ip_prefix": "18.99.212.0/25",
+      "region": "eu-south-1",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-south-1"
+    },
+    {
       "ip_prefix": "18.100.209.192/28",
       "region": "eu-south-2",
       "service": "CODEBUILD",
       "network_border_group": "eu-south-2"
     },
     {
+      "ip_prefix": "18.96.197.0/25",
+      "region": "eu-south-2",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-south-2"
+    },
+    {
       "ip_prefix": "3.251.148.120/29",
+      "region": "eu-west-1",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-west-1"
+    },
+    {
+      "ip_prefix": "3.40.146.128/25",
       "region": "eu-west-1",
       "service": "CODEBUILD",
       "network_border_group": "eu-west-1"
@@ -55707,6 +55989,12 @@
       "network_border_group": "eu-west-2"
     },
     {
+      "ip_prefix": "3.41.22.0/25",
+      "region": "eu-west-2",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-west-2"
+    },
+    {
       "ip_prefix": "35.176.92.32/29",
       "region": "eu-west-2",
       "service": "CODEBUILD",
@@ -55719,10 +56007,22 @@
       "network_border_group": "eu-west-3"
     },
     {
+      "ip_prefix": "18.98.68.128/25",
+      "region": "eu-west-3",
+      "service": "CODEBUILD",
+      "network_border_group": "eu-west-3"
+    },
+    {
       "ip_prefix": "52.47.73.72/29",
       "region": "eu-west-3",
       "service": "CODEBUILD",
       "network_border_group": "eu-west-3"
+    },
+    {
+      "ip_prefix": "18.96.161.128/25",
+      "region": "il-central-1",
+      "service": "CODEBUILD",
+      "network_border_group": "il-central-1"
     },
     {
       "ip_prefix": "51.16.103.16/28",
@@ -55755,6 +56055,18 @@
       "network_border_group": "sa-east-1"
     },
     {
+      "ip_prefix": "3.44.196.128/25",
+      "region": "sa-east-1",
+      "service": "CODEBUILD",
+      "network_border_group": "sa-east-1"
+    },
+    {
+      "ip_prefix": "3.41.224.0/25",
+      "region": "us-east-1",
+      "service": "CODEBUILD",
+      "network_border_group": "us-east-1"
+    },
+    {
       "ip_prefix": "34.228.4.208/28",
       "region": "us-east-1",
       "service": "CODEBUILD",
@@ -55779,6 +56091,12 @@
       "network_border_group": "us-east-2"
     },
     {
+      "ip_prefix": "3.43.80.0/25",
+      "region": "us-east-2",
+      "service": "CODEBUILD",
+      "network_border_group": "us-east-2"
+    },
+    {
       "ip_prefix": "52.15.247.208/29",
       "region": "us-east-2",
       "service": "CODEBUILD",
@@ -55795,6 +56113,18 @@
       "region": "us-west-1",
       "service": "CODEBUILD",
       "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "3.42.16.128/25",
+      "region": "us-west-1",
+      "service": "CODEBUILD",
+      "network_border_group": "us-west-1"
+    },
+    {
+      "ip_prefix": "18.98.52.0/25",
+      "region": "us-west-2",
+      "service": "CODEBUILD",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "35.82.136.192/29",
@@ -61605,6 +61935,12 @@
       "network_border_group": "eusc-de-east-1"
     },
     {
+      "ip_prefix": "51.72.40.0/25",
+      "region": "eusc-de-east-1",
+      "service": "EFS",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
       "ip_prefix": "51.72.56.0/22",
       "region": "eusc-de-east-1",
       "service": "EFS",
@@ -61690,6 +62026,12 @@
     },
     {
       "ip_prefix": "13.197.100.0/22",
+      "region": "ap-northeast-1",
+      "service": "EFS",
+      "network_border_group": "ap-northeast-1"
+    },
+    {
+      "ip_prefix": "13.197.174.0/23",
       "region": "ap-northeast-1",
       "service": "EFS",
       "network_border_group": "ap-northeast-1"
@@ -62125,6 +62467,24 @@
       "region": "us-east-1",
       "service": "EFS",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.202.232.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.202.234.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "13.185.168.0/23",
+      "region": "us-east-2",
+      "service": "EFS",
+      "network_border_group": "us-east-2"
     },
     {
       "ip_prefix": "77.112.112.0/22",
@@ -66993,6 +67353,12 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c00a::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:80::/59",
@@ -71979,6 +72345,12 @@
       "region": "ap-southeast-4",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-4"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c009::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-mia-2"
     },
     {
       "ipv6_prefix": "2602:f7db::/44",
@@ -78071,6 +78443,12 @@
       "network_border_group": "us-south-1"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c807::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "ipv6_prefix": "2606:f40:2100::/40",
       "region": "eu-south-2",
       "service": "AMAZON",
@@ -78279,6 +78657,12 @@
       "region": "us-east-2",
       "service": "AMAZON",
       "network_border_group": "us-east-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c808::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:a200::/60",
@@ -79605,6 +79989,12 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c809::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2606:7b40:1b0d:8200::/56",
@@ -81729,6 +82119,12 @@
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c00b::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2600:f0fb:f10b::/48",
@@ -91571,6 +91967,12 @@
       "network_border_group": "us-west-2"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c00a::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-chi-2"
+    },
+    {
       "ipv6_prefix": "2606:7b40:10ff:80::/59",
       "region": "ap-southeast-4",
       "service": "EC2",
@@ -95631,6 +96033,12 @@
       "region": "ap-southeast-4",
       "service": "EC2",
       "network_border_group": "ap-southeast-4"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c009::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-mia-2"
     },
     {
       "ipv6_prefix": "2602:f7db::/44",
@@ -100613,6 +101021,12 @@
       "network_border_group": "us-south-1"
     },
     {
+      "ipv6_prefix": "2600:f0fb:c807::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-mia-2"
+    },
+    {
       "ipv6_prefix": "2606:f40:2100::/40",
       "region": "eu-south-2",
       "service": "EC2",
@@ -100773,6 +101187,12 @@
       "region": "us-east-2",
       "service": "EC2",
       "network_border_group": "us-east-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c808::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:a200::/60",
@@ -101865,6 +102285,12 @@
       "region": "us-west-2",
       "service": "EC2",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c809::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2606:7b40:1b0d:8200::/56",
@@ -103569,6 +103995,12 @@
       "region": "us-east-1",
       "service": "EC2",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c00b::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2600:f0fb:f10b::/48",
