@@ -32,7 +32,7 @@ import yaml
 
 # configuration possible below
 
-version = "0.2.43"
+version = "0.2.44"
 logo = r"""
    _____ ____    _____  _   _  _____   _____       _            _
   / ____|___ \  |  __ \| \ | |/ ____| |  __ \     | |          | |
