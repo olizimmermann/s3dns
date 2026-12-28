@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797770825",
-  "createDate": "2026-12-20-12-47-05",
+  "syncToken": "1798403826",
+  "createDate": "2026-12-27-20-37-06",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -1255,6 +1255,12 @@
       "region": "ap-southeast-3",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-3"
+    },
+    {
+      "ip_prefix": "103.14.5.0/24",
+      "region": "GLOBAL",
+      "service": "AMAZON",
+      "network_border_group": "GLOBAL"
     },
     {
       "ip_prefix": "150.222.52.224/27",
@@ -4633,6 +4639,12 @@
       "region": "ap-south-1",
       "service": "AMAZON",
       "network_border_group": "ap-south-1"
+    },
+    {
+      "ip_prefix": "103.14.4.0/24",
+      "region": "GLOBAL",
+      "service": "AMAZON",
+      "network_border_group": "GLOBAL"
     },
     {
       "ip_prefix": "150.222.112.0/24",
@@ -36201,6 +36213,12 @@
       "network_border_group": "sa-west-1"
     },
     {
+      "ip_prefix": "83.161.70.0/23",
+      "region": "sa-west-1",
+      "service": "AMAZON",
+      "network_border_group": "sa-west-1"
+    },
+    {
       "ip_prefix": "100.27.238.0/23",
       "region": "us-east-1",
       "service": "AMAZON",
@@ -54501,6 +54519,12 @@
       "network_border_group": "GLOBAL"
     },
     {
+      "ip_prefix": "103.14.5.0/24",
+      "region": "GLOBAL",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "GLOBAL"
+    },
+    {
       "ip_prefix": "35.34.105.0/24",
       "region": "eu-west-3",
       "service": "GLOBALACCELERATOR",
@@ -54568,6 +54592,12 @@
     },
     {
       "ip_prefix": "15.197.32.0/23",
+      "region": "GLOBAL",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "GLOBAL"
+    },
+    {
+      "ip_prefix": "103.14.4.0/24",
       "region": "GLOBAL",
       "service": "GLOBALACCELERATOR",
       "network_border_group": "GLOBAL"
@@ -62842,6 +62872,18 @@
     },
     {
       "ip_prefix": "32.202.234.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.203.38.0/23",
+      "region": "us-east-1",
+      "service": "EFS",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.203.40.0/23",
       "region": "us-east-1",
       "service": "EFS",
       "network_border_group": "us-east-1"
